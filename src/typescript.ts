@@ -22,3 +22,11 @@ function createMessage (name:string, a: number, b: number):string {
 let userId: string | number;
 userId = "user_42";
 userId = 42;
+
+
+export function getTicketInfo(id: string | number) {
+    if(typeof id === "string") {
+        id.toLowerCase()
+    }
+    
+}
